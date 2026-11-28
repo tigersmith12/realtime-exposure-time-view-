@@ -33,3 +33,5 @@ Work stays on the Arena-assigned branch. The eventual PR targets `main`; the own
 ## Responsive layout
 
 See [mobile layout](mobile-layout.md) for the proposed screen structure, touch interactions, and responsive acceptance criteria.
+
+The current event-only simulator does not model frame readout or background subtraction. Its detector-wide comparison reports shot-noise-limited SNR (`N / √N` for positive counts) and marks read noise as not modeled for every mode. A frame detector model would be needed before reporting read-noise contributions.

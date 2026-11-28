@@ -46,3 +46,7 @@ Breakpoints are guidelines; check actual content fit. Avoid fixed viewport heigh
 - At 320, 390, and 768 CSS px, verify no page-level horizontal scrolling, clipped controls, or overlapping labels. Check phone landscape too.
 - With touch alone, switch maps, inspect a pixel, zoom/reset, select 10 ms and cumulative exposure, scrub, add/remove a mask, and return to live follow.
 - Resize or rotate while replaying: selected time, masks, detector, and pixel selection persist. Both views still report results computed from the same session.
+
+## Current verification
+
+Headless Chromium passed responsive-width and touch-emulation smoke checks, including switching maps, selecting a pixel, zooming, scrubbing, replay, and adding/removing masks. Physical iOS Safari and Android Chrome checks are still pending; in particular, verify page scrolling versus canvas panning and selection persistence on rotation.
