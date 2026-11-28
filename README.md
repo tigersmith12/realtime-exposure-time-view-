@@ -24,3 +24,9 @@ The production build is a static site in `dist/` with relative asset URLs. It wo
 3. Open the `github-pages` environment URL from the successful run. For the standard project site, this is `https://tigersmith12.github.io/realtime-exposure-time-view-/`.
 
 The workflow is manual: pushes and pull requests do not publish automatically. Deploying another branch replaces the same Pages site; it does not create a separate preview URL. Treat the published demo as public unless your Pages settings explicitly restrict access.
+
+## Dynamic capture demo
+
+Turn on **Dynamic capture**, pause the stream if you want a stable comparison, and select a **Stellar flare**, **Satellite streak**, or **First well clipping** marker on the timeline. The selected map jumps to the one-second bin containing the event; the cumulative map integrates retained history up to the end of that bin. **Turbulence jitter** applies a small deterministic pointing offset per second, preserving sharp structure within a slice while blurring the cumulative capture. Toggles re-simulate retained history, not just future arrivals.
+
+**Well clipping** caps only the cumulative display at 120 photon-equivalent counts per pixel, an illustrative simulator setting, not a calibrated detector specification. Raw counts and telemetry remain intact. **Difference map** subtracts the displayed cumulative rate from the selected rate, after accounting for effective exposure time. Orange marks a higher selected rate; blue marks a higher cumulative rate. Differences can include shot noise as well as transients and clipping.
