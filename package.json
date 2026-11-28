@@ -1,0 +1,34 @@
+{
+  "name": "realtime-exposure-time-view-",
+  "version": "1.0.0",
+  "description": "A planned dark-mode web workspace for inspecting synthetic time-resolved nebula observations across custom exposure windows. The initial preview will run locally in the browser with no external data APIs or keys.",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tigersmith12/realtime-exposure-time-view-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tigersmith12/realtime-exposure-time-view-/issues"
+  },
+  "homepage": "https://github.com/tigersmith12/realtime-exposure-time-view-#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "type": "module"
+}
