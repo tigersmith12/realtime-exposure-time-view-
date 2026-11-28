@@ -2,7 +2,7 @@
 
 A planned dark-mode web workspace for inspecting synthetic time-resolved nebula observations across custom exposure windows. The initial preview will run locally in the browser with no external data APIs or keys.
 
-**Status:** Initial simulated session preview is runnable. Exposure comparison, replay, masking, and full telemetry are planned.
+**Status:** Initial simulated session preview is runnable. The paired viewport compares recent exposure with the retained integration. Timeline scrubbing, replay, and bad-time masking are implemented. Exposure telemetry includes paired histograms and shot-noise-only SNR estimates.
 
 - [Project definition](project.md) — scope, architecture, and measurement conventions
 - [Living plan](plan.md) — implementation order and acceptance criteria
